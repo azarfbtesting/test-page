@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Security research test page. The text below is escaped, so nothing runs on this page itself. -->
 <title>Test title &lt;img src=x onerror=console.log('DOMXSS_CANARY_7f31_title')&gt;</title>
-<meta name="description" content="Test description &lt;img src=x onerror=console.log('DOMXSS_CANARY_7f31_desc')&gt;">
+<meta name="description" content="Test description &lt;video&gt;&lt;source onerror=console.log('DOMXSS_CANARY_7f31_desc')&gt;&lt;/video&gt;">
 </head>
 <body>
-<h1>Test heading &lt;img src=x onerror=console.log('DOMXSS_CANARY_7f31_h1')&gt;</h1>
-<p>This is a harmless security research test page. It only writes a marker to the browser console.</p>
+<h1>Test heading &lt;img src=x onerror=alert(document.domain)&gt;</h1>
+<p>This is a harmless security research test page. It only writes a marker to the browser console or shows a popup with the domain name.</p>
 </body>
 </html>
